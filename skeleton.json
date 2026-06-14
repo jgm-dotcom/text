@@ -1,0 +1,54 @@
+{
+"skeleton": { "hash": "ALBrxmYw2LA4tJCgHWoSYLgwamw", "spine": "3.8.99", "x": -214.13, "y": -214.57, "width": 428.27, "height": 429.14 },
+"bones": [
+	{ "name": "root" },
+	{ "name": "bone", "parent": "root" },
+	{ "name": "1", "parent": "bone", "scaleX": 1.035, "scaleY": 1.035 },
+	{ "name": "3", "parent": "bone", "scaleX": 2.6512, "scaleY": 2.6512 },
+	{ "name": "2", "parent": "bone", "scaleX": 0.1077, "scaleY": 0.1077 },
+	{ "name": "4", "parent": "bone", "scaleX": 0.1043, "scaleY": 0.1043 },
+	{ "name": "5", "parent": "bone", "scaleX": 0.1052, "scaleY": 0.1052 },
+	{ "name": "6", "parent": "bone", "scaleX": 0.1059, "scaleY": 0.1059 },
+	{ "name": "7", "parent": "bone", "scaleX": 0.1039, "scaleY": 0.1039 }
+],
+"slots": [
+	{ "name": "1", "bone": "1", "attachment": "0a96dd8fed4512dc598261441280b1cf" },
+	{ "name": "2", "bone": "2", "attachment": "dialer-low" },
+	{ "name": "3", "bone": "3", "attachment": "c441cf539cb664dd386e39f1311ed428" },
+	{ "name": "4", "bone": "4", "attachment": "b1425cf24665fb634c28abe162cb02b2" },
+	{ "name": "5", "bone": "5", "attachment": "1f8cd47240911eac68c12f0cf6d66b07" },
+	{ "name": "6", "bone": "6", "attachment": "Screenshot 2026-06-14 164355" },
+	{ "name": "7", "bone": "7", "attachment": "Screenshot 2026-06-14 164419" }
+],
+"skins": [
+	{
+		"name": "default",
+		"attachments": {
+			"1": {
+				"0a96dd8fed4512dc598261441280b1cf": { "scaleX": 0.1036, "scaleY": 0.1036, "width": 702, "height": 697 }
+			},
+			"2": {
+				"dialer-low": { "width": 687, "height": 692 }
+			},
+			"3": {
+				"c441cf539cb664dd386e39f1311ed428": { "scaleX": 0.04, "scaleY": 0.04, "width": 698, "height": 697 }
+			},
+			"4": {
+				"b1425cf24665fb634c28abe162cb02b2": { "width": 697, "height": 701 }
+			},
+			"5": {
+				"1f8cd47240911eac68c12f0cf6d66b07": { "width": 700, "height": 698 }
+			},
+			"6": {
+				"Screenshot 2026-06-14 164355": { "x": 5.02, "width": 697, "height": 688 }
+			},
+			"7": {
+				"Screenshot 2026-06-14 164419": { "x": 5.02, "width": 701, "height": 700 }
+			}
+		}
+	}
+],
+"animations": {
+	"animation": {}
+}
+}
